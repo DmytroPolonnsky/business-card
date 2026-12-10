@@ -1,8 +1,11 @@
 import Header from './components/Header'
+import ProfileCard from './components/ProfileCard'
+import Services from './components/Services'
+import ContactLinks from './components/ContactLinks'
 import Footer from './components/Footer'
 import { useLanguage } from './hooks/useLanguage'
 import { useTheme } from './hooks/useTheme'
-import { profile, ui } from './data'
+import { ui } from './data'
 
 export default function App() {
   const { lang, toggleLang } = useLanguage()
@@ -23,8 +26,9 @@ export default function App() {
 
       {/* flex-1: основний блок займає весь вільний простір між шапкою та футером */}
       <main id="main" className="mx-auto flex w-full max-w-3xl flex-1 flex-col justify-center px-6 py-12">
-        {/* Тимчасово: тут з'являться картка, послуги та контакти */}
-        <h1 className="text-4xl font-semibold tracking-tight">{profile.name[lang]}</h1>
+        <ProfileCard lang={lang} />
+        <Services lang={lang} />
+        <ContactLinks lang={lang} />
       </main>
 
       <Footer lang={lang} />
