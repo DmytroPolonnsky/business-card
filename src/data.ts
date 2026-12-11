@@ -69,6 +69,7 @@ export const contacts = {
     { label: { uk: 'Telegram', en: 'Telegram' }, href: 'https://t.me/Dmytro_123okorok' },
     { label: { uk: 'LinkedIn', en: 'LinkedIn' }, href: 'https://www.linkedin.com/in/dmytro-polonnsky-0281bb455' },
     { label: { uk: 'GitHub', en: 'GitHub' }, href: 'https://github.com/DmytroPolonnsky' },
+    { label: { uk: 'Резюме', en: 'Resume' }, href: 'https://resume-bu8.pages.dev/' },
   ] as ContactItem[],
 }
 
